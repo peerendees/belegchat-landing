@@ -1,0 +1,17 @@
+{
+    admin off
+    persist_config off
+}
+
+:8080 {
+    header {
+        Strict-Transport-Security "max-age=63072000"
+        Cache-Control "max-age=0, must-revalidate"
+    }
+    @root host belegchat.de
+    redir @root https://www.belegchat.de{uri} 307
+    root * /srv
+    encode zstd gzip
+    try_files {path} {path}.html
+    file_server
+}

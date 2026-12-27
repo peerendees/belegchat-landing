@@ -1,0 +1,8 @@
+**
+!Caddyfile
+!assets/
+!assets/**
+!index.html
+!datenschutz.html
+!impressum.html
+!nutzungsbedingungen.html
